@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Allow `firebase_remote_config` 7.x, so apps on `firebase_core` 5.x can depend on `ads_kit`.
+
 ## 0.1.1
 
 - Fix: a zero or negative `health_failure_threshold` in remote config now falls back to the default of 3 instead of throwing in `AdManager.boot()` (debug) or tripping on every failure (release).

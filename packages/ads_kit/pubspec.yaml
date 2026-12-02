@@ -3,7 +3,7 @@ description: >-
   Mediation-platform-independent ad abstraction: AdProvider contract,
   AdManager, frequency capping, health monitoring and remote-config-driven
   provider selection.
-version: 0.1.1
+version: 0.1.2
 homepage: https://github.com/erenmalkoc/ads_kit
 repository: https://github.com/erenmalkoc/ads_kit/tree/main/packages/ads_kit
 
@@ -16,7 +16,7 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
-  firebase_remote_config: ^6.0.0
+  firebase_remote_config: ">=6.0.0 <8.0.0"
   meta: ^1.17.0
 
 dev_dependencies:
