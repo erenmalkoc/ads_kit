@@ -10,6 +10,7 @@ workspace:
   - packages/ads_kit
   - packages/ads_kit_levelplay
   - packages/ads_kit_max
+  - packages/ads_kit_admob
   - example
 
 dev_dependencies:

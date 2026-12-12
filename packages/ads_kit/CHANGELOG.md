@@ -3,6 +3,7 @@
 ## 0.1.2
 
 - Allow `firebase_remote_config` 7.x, so apps on `firebase_core` 5.x can depend on `ads_kit`.
+- Docs: the README points to the new `ads_kit_admob` provider.
 
 ## 0.1.1
 

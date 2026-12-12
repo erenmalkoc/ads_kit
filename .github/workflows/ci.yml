@@ -49,5 +49,5 @@ jobs:
         run: melos run test
 
       - name: Publish dry-run
-        # --no-private selects exactly the three published packages.
+        # --no-private selects exactly the published packages.
         run: melos exec --no-private -- flutter pub publish --dry-run
