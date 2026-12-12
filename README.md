@@ -3,6 +3,7 @@
 [![pub package](https://img.shields.io/pub/v/ads_kit.svg?label=ads_kit)](https://pub.dev/packages/ads_kit)
 [![pub package](https://img.shields.io/pub/v/ads_kit_levelplay.svg?label=ads_kit_levelplay)](https://pub.dev/packages/ads_kit_levelplay)
 [![pub package](https://img.shields.io/pub/v/ads_kit_max.svg?label=ads_kit_max)](https://pub.dev/packages/ads_kit_max)
+[![pub package](https://img.shields.io/pub/v/ads_kit_admob.svg?label=ads_kit_admob)](https://pub.dev/packages/ads_kit_admob)
 
 A mediation-platform-independent ad abstraction for Flutter apps. App code
 depends only on `ads_kit` — never on a mediation SDK directly — so swapping
@@ -13,9 +14,10 @@ providers is a remote-config value, not a store release.
 | `ads_kit` | [pub.dev/packages/ads_kit](https://pub.dev/packages/ads_kit) | The contract + `AdManager`. The only package app code imports. |
 | `ads_kit_levelplay` | [pub.dev/packages/ads_kit_levelplay](https://pub.dev/packages/ads_kit_levelplay) | Unity LevelPlay (ironSource) provider. |
 | `ads_kit_max` | [pub.dev/packages/ads_kit_max](https://pub.dev/packages/ads_kit_max) | AppLovin MAX provider. |
+| `ads_kit_admob` | [pub.dev/packages/ads_kit_admob](https://pub.dev/packages/ads_kit_admob) | Google AdMob provider. |
 
 ```bash
-flutter pub add ads_kit ads_kit_levelplay   # or ads_kit_max
+flutter pub add ads_kit ads_kit_levelplay   # or ads_kit_max, ads_kit_admob
 ```
 
 ## Why
@@ -35,6 +37,7 @@ packages/
                         # Zero dependencies on any ad network SDK.
   ads_kit_levelplay/    # LevelPlayAdProvider — wraps unity_levelplay_mediation.
   ads_kit_max/          # MaxAdProvider — wraps applovin_max.
+  ads_kit_admob/        # AdMobAdProvider — wraps google_mobile_ads.
 example/                # Runnable demo: switch providers, try every format,
                         # watch the live AdEvent stream.
 ```
@@ -58,6 +61,7 @@ the abstraction is pointless.
 // main.dart — register whichever provider packages this app ships with.
 AdManager.register('levelplay', () => LevelPlayAdProvider());
 AdManager.register('max', () => MaxAdProvider());
+AdManager.register('admob', () => AdMobAdProvider());
 
 await AdManager.boot(
   consent: myResolvedConsent,

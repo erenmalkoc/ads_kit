@@ -6,7 +6,8 @@ swapping ad providers is a remote-config value, not a store release.
 
 Provider implementations live in their own packages (e.g.
 [`ads_kit_levelplay`](https://pub.dev/packages/ads_kit_levelplay) for Unity
-LevelPlay, [`ads_kit_max`](https://pub.dev/packages/ads_kit_max) for AppLovin MAX)
+LevelPlay, [`ads_kit_max`](https://pub.dev/packages/ads_kit_max) for AppLovin MAX,
+[`ads_kit_admob`](https://pub.dev/packages/ads_kit_admob) for Google AdMob)
 and translate their SDK's types into this package's vocabulary. **No ad-SDK
 type ever crosses into `ads_kit`'s public API.**
 
